@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NextGen AI Solutions | AI Software &amp; Digital Transformation Agency</title>
+  <meta name="description" content="NextGen AI Solutions builds AI-powered software, chatbots, automation and modern web &amp; mobile products that help startups, SMEs and enterprises grow faster.">
+  <meta name="theme-color" content="#2563EB">
+
+  <!-- Preconnect for font performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="NextGen AI Solutions home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="17" cy="17" r="16" stroke="url(#brandGrad)" stroke-width="2"/>
+            <circle cx="17" cy="9" r="2.4" fill="#06B6D4"/>
+            <circle cx="10" cy="21" r="2.4" fill="#2563EB"/>
+            <circle cx="24" cy="21" r="2.4" fill="#7C3AED"/>
+            <path d="M17 9L10 21M17 9L24 21M10 21H24" stroke="url(#brandGrad)" stroke-width="1.4"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="34" y2="34">
+                <stop stop-color="#2563EB"/>
+                <stop offset="0.5" stop-color="#7C3AED"/>
+                <stop offset="1" stop-color="#06B6D4"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-name">NextGen <strong>AI</strong> Solutions</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul>
+          <li><a href="#home" class="nav-link active-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#blog" class="nav-link">Blog</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Get Free Consultation</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <canvas id="neuralCanvas" class="neural-canvas" aria-hidden="true"></canvas>
+      <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">AI Software &amp; Digital Transformation Agency</p>
+          <h1 class="hero-title">AI Solutions That Drive <span class="text-gradient">Business Growth</span></h1>
+          <p class="hero-sub">We build intelligent software, AI-powered automation, scalable websites, and modern digital solutions that help businesses grow faster.</p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Get Free Consultation</a>
+            <a href="#projects" class="btn btn-ghost">View Our Work</a>
+          </div>
+
+          <dl class="hero-stats" id="heroStats">
+            <div class="stat">
+              <dt class="stat-number" data-count="150" data-suffix="+">0</dt>
+              <dd class="stat-label">Projects Delivered</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-number" data-count="70" data-suffix="+">0</dt>
+              <dd class="stat-label">Happy Clients</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-number" data-count="18" data-suffix="">0</dt>
+              <dd class="stat-label">Countries Served</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat-number" data-count="99" data-suffix="%">0</dt>
+              <dd class="stat-label">Client Satisfaction</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="orb-frame">
+            <div class="orb-core">
+              <svg viewBox="0 0 120 120" class="orb-icon">
+                <circle cx="60" cy="60" r="46" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+                <circle cx="60" cy="60" r="30" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+                <circle cx="60" cy="60" r="8" fill="#fff"/>
+              </svg>
+            </div>
+            <div class="orbit orbit-a"><span class="node node-1"></span></div>
+            <div class="orbit orbit-b"><span class="node node-2"></span></div>
+            <div class="orbit orbit-c"><span class="node node-3"></span></div>
+          </div>
+          <div class="float-card float-card--top">
+            <span class="float-dot"></span> Model deployed
+          </div>
+          <div class="float-card float-card--bottom">
+            <span class="float-dot float-dot--alt"></span> Automation active
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--dark">About Us</p>
+          <h2 class="section-title">Engineers and strategists building <span class="text-gradient">practical AI</span>, not hype</h2>
+          <p class="section-sub">NextGen AI Solutions is a technology partner for startups, SMEs, and enterprises that need software which actually ships, scales, and moves the business metrics that matter.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-copy reveal">
+            <p>We pair experienced engineers with product-minded strategists to design, build, and support AI-driven software. From the first discovery call to long-term maintenance, our teams stay close to the outcomes our clients care about &mdash; revenue, retention, and efficiency.</p>
+
+            <div class="mission-vision">
+              <div class="mv-card">
+                <h3>Our Mission</h3>
+                <p>Help startups, SMEs, and enterprises grow using AI-powered software, automation, and digital transformation.</p>
+              </div>
+              <div class="mv-card">
+                <h3>Our Vision</h3>
+                <p>Become a trusted global technology partner delivering innovative and scalable AI solutions.</p>
+              </div>
+            </div>
+          </article>
+
+          <ul class="values-grid reveal" aria-label="Core values">
+            <li class="value-card">
+              <span class="value-icon" aria-hidden="true">💡</span>
+              <h3>Innovation</h3>
+              <p>We explore new AI models and tools so our clients don't have to.</p>
+            </li>
+            <li class="value-card">
+              <span class="value-icon" aria-hidden="true">🤝</span>
+              <h3>Integrity</h3>
+              <p>Honest timelines, honest pricing, honest advice &mdash; every time.</p>
+            </li>
+            <li class="value-card">
+              <span class="value-icon" aria-hidden="true">🔍</span>
+              <h3>Transparency</h3>
+              <p>Clear progress updates and open communication at every stage.</p>
+            </li>
+            <li class="value-card">
+              <span class="value-icon" aria-hidden="true">⭐</span>
+              <h3>Quality</h3>
+              <p>Rigorous testing and code review baked into every delivery.</p>
+            </li>
+            <li class="value-card">
+              <span class="value-icon" aria-hidden="true">🧩</span>
+              <h3>Collaboration</h3>
+              <p>We work as an extension of your team, not a detached vendor.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section section--tint" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--dark">Services</p>
+          <h2 class="section-title">End-to-end capability, <span class="text-gradient">one accountable partner</span></h2>
+          <p class="section-sub">From a single AI feature to a full digital transformation programme, our services cover every layer of the stack.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">💬</span>
+            <h3>AI Chatbot Development</h3>
+            <p>Conversational assistants that qualify leads, answer support queries, and integrate with your existing tools.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">🖥️</span>
+            <h3>Custom Software Development</h3>
+            <p>Bespoke internal tools and platforms engineered around your exact workflows and growth plans.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">🌐</span>
+            <h3>Website Development</h3>
+            <p>Fast, accessible, conversion-focused websites built on clean, maintainable code.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">📱</span>
+            <h3>Mobile App Development</h3>
+            <p>Native-feel iOS and Android apps that keep customers engaged wherever they are.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">🎨</span>
+            <h3>UI/UX Design</h3>
+            <p>Research-driven interface design that makes complex products feel effortless to use.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">☁️</span>
+            <h3>Cloud Solutions</h3>
+            <p>Scalable, secure cloud architecture on AWS and beyond, built to handle real growth.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">⚙️</span>
+            <h3>Business Automation</h3>
+            <p>Workflow automation that removes repetitive manual work from your team's day.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">📊</span>
+            <h3>Data Analytics</h3>
+            <p>Dashboards and pipelines that turn raw data into decisions your team can act on.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">🧠</span>
+            <h3>Machine Learning</h3>
+            <p>Custom models for prediction, recommendation, and classification tuned to your data.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">🔗</span>
+            <h3>API Development</h3>
+            <p>Robust, documented APIs that connect your systems and third-party services reliably.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">🛡️</span>
+            <h3>Cybersecurity</h3>
+            <p>Security audits and hardening that protect your product and your customers' data.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-icon" aria-hidden="true">🛠️</span>
+            <h3>Maintenance &amp; Support</h3>
+            <p>Ongoing monitoring, updates, and support so your product keeps running smoothly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE US ===================== -->
+    <section class="section" id="why-us">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--dark">Why Choose Us</p>
+          <h2 class="section-title">Built for teams who need <span class="text-gradient">results, not excuses</span></h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">👥</span>
+            <h3>Experienced Team</h3>
+            <p>Senior engineers and designers with real production experience across industries.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">🚀</span>
+            <h3>Latest AI Technologies</h3>
+            <p>We stay current with the model and tooling landscape so your product doesn't fall behind.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">💰</span>
+            <h3>Affordable Pricing</h3>
+            <p>Transparent, value-based pricing with no hidden costs or scope surprises.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">⚡</span>
+            <h3>Fast Delivery</h3>
+            <p>Agile sprints and clear milestones keep your project moving without cutting corners.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">🕐</span>
+            <h3>24/7 Support</h3>
+            <p>Round-the-clock monitoring and support so issues get resolved before they escalate.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">📈</span>
+            <h3>Scalable Solutions</h3>
+            <p>Architecture designed to grow with your user base, not one you'll need to rebuild.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED PROJECTS ===================== -->
+    <section class="section section--tint" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--dark">Featured Projects</p>
+          <h2 class="section-title">Work that <span class="text-gradient">moved the needle</span></h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-thumb project-thumb--healthcare" role="img" aria-label="Illustration representing a healthcare AI assistant interface"></div>
+            <div class="project-body">
+              <h3>Healthcare AI Assistant</h3>
+              <p>A conversational assistant that triages patient queries, schedules appointments, and summarises records for clinicians.</p>
+              <p class="project-tech"><strong>Tech:</strong> Python, OpenAI API, Node.js, PostgreSQL</p>
+              <p class="project-impact"><strong>Impact:</strong> Reduced front-desk call volume by 42% within three months.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb project-thumb--ecommerce" role="img" aria-label="Illustration representing an e-commerce recommendation engine"></div>
+            <div class="project-body">
+              <h3>E-commerce Recommendation Engine</h3>
+              <p>A machine-learning recommendation layer personalising product discovery across web and mobile storefronts.</p>
+              <p class="project-tech"><strong>Tech:</strong> Python, TensorFlow, AWS, MongoDB</p>
+              <p class="project-impact"><strong>Impact:</strong> Lifted average order value by 27% year-over-year.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb project-thumb--school" role="img" aria-label="Illustration representing a school management system dashboard"></div>
+            <div class="project-body">
+              <h3>School Management System</h3>
+              <p>A unified platform for admissions, attendance, grading, and parent communication for a multi-campus school group.</p>
+              <p class="project-tech"><strong>Tech:</strong> Node.js, React-free JS, Firebase, Docker</p>
+              <p class="project-impact"><strong>Impact:</strong> Cut administrative processing time by 60%.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb project-thumb--restaurant" role="img" aria-label="Illustration representing a restaurant ordering platform"></div>
+            <div class="project-body">
+              <h3>Restaurant Ordering Platform</h3>
+              <p>An online ordering and kitchen-display system built for multi-location restaurant groups.</p>
+              <p class="project-tech"><strong>Tech:</strong> JavaScript, Node.js, PostgreSQL, AWS</p>
+              <p class="project-impact"><strong>Impact:</strong> Grew online order volume by 3.4x in six months.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TECHNOLOGIES ===================== -->
+    <section class="section" id="technologies">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--dark">Technologies</p>
+          <h2 class="section-title">Our <span class="text-gradient">technology stack</span></h2>
+        </div>
+
+        <ul class="tech-grid reveal" aria-label="Technologies we use">
+          <li class="tech-chip"><span aria-hidden="true">🟧</span>HTML5</li>
+          <li class="tech-chip"><span aria-hidden="true">🟦</span>CSS3</li>
+          <li class="tech-chip"><span aria-hidden="true">🟨</span>JavaScript</li>
+          <li class="tech-chip"><span aria-hidden="true">🐍</span>Python</li>
+          <li class="tech-chip"><span aria-hidden="true">🟩</span>Node.js</li>
+          <li class="tech-chip"><span aria-hidden="true">🔥</span>Firebase</li>
+          <li class="tech-chip"><span aria-hidden="true">☁️</span>AWS</li>
+          <li class="tech-chip"><span aria-hidden="true">🐳</span>Docker</li>
+          <li class="tech-chip"><span aria-hidden="true">🍃</span>MongoDB</li>
+          <li class="tech-chip"><span aria-hidden="true">🐘</span>PostgreSQL</li>
+          <li class="tech-chip"><span aria-hidden="true">🤖</span>OpenAI</li>
+          <li class="tech-chip"><span aria-hidden="true">🧠</span>TensorFlow</li>
+          <li class="tech-chip"><span aria-hidden="true">🐙</span>GitHub</li>
+          <li class="tech-chip"><span aria-hidden="true">🎯</span>Figma</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== PROCESS ===================== -->
+    <section class="section section--tint" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--dark">Development Process</p>
+          <h2 class="section-title">A clear path from <span class="text-gradient">idea to launch</span></h2>
+        </div>
+
+        <ol class="timeline reveal">
+          <li class="timeline-step">
+            <span class="timeline-index">01</span>
+            <h3>Discovery</h3>
+            <p>We learn your business, users, and goals to define what success looks like.</p>
+          </li>
+          <li class="timeline-step">
+            <span class="timeline-index">02</span>
+            <h3>Planning</h3>
+            <p>Scope, timeline, and technical architecture are mapped out before a line of code is written.</p>
+          </li>
+          <li class="timeline-step">
+            <span class="timeline-index">03</span>
+            <h3>UI/UX Design</h3>
+            <p>Wireframes and polished visual design tested against real user needs.</p>
+          </li>
+          <li class="timeline-step">
+            <span class="timeline-index">04</span>
+            <h3>Development</h3>
+            <p>Agile sprints turn designs into working, tested software.</p>
+          </li>
+          <li class="timeline-step">
+            <span class="timeline-index">05</span>
+            <h3>Testing</h3>
+            <p>Functional, performance, and security testing before anything ships.</p>
+          </li>
+          <li class="timeline-step">
+            <span class="timeline-index">06</span>
+            <h3>Deployment</h3>
+            <p>Smooth, monitored release to production with rollback plans in place.</p>
+          </li>
+          <li class="timeline-step">
+            <span class="timeline-index">07</span>
+            <h3>Support</h3>
+            <p>Ongoing maintenance and improvements as your product and users grow.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--dark">Testimonials</p>
+          <h2 class="section-title">Trusted by teams who <span class="text-gradient">needed it to work</span></h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>&ldquo;NextGen rebuilt our support workflow around an AI assistant, and our response times dropped almost overnight. They communicated clearly at every step.&rdquo;</p>
+            <footer class="testimonial-author">
+              <span class="avatar" aria-hidden="true">A</span>
+              <div>
+                Ananya Sharma
+                <span class="testimonial-role">Head of Customer Success, Brightline Retail</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>&ldquo;The recommendation engine they built lifted our conversion rate within the first quarter. Genuinely one of the best technical partners we've worked with.&rdquo;</p>
+            <footer class="testimonial-author">
+              <span class="avatar" aria-hidden="true">R</span>
+              <div>
+                Rohit Malhotra
+                <span class="testimonial-role">Founder &amp; CEO, Kartify</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>&ldquo;From discovery to launch, the team was transparent about timelines and cost. Our school management platform has been rock solid since day one.&rdquo;</p>
+            <footer class="testimonial-author">
+              <span class="avatar" aria-hidden="true">P</span>
+              <div>
+                Priya Nair
+                <span class="testimonial-role">Operations Director, Horizon Schools Group</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>&ldquo;Our online orders more than tripled after launch. NextGen understood exactly what our kitchens and customers needed.&rdquo;</p>
+            <footer class="testimonial-author">
+              <span class="avatar" aria-hidden="true">D</span>
+              <div>
+                David Fernandes
+                <span class="testimonial-role">CEO, Spice Route Restaurants</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRICING ===================== -->
+    <section class="section section--tint" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--dark">Pricing</p>
+          <h2 class="section-title">Plans that scale <span class="text-gradient">with your business</span></h2>
+          <p class="section-sub">Every engagement starts with a free consultation to scope the right plan for you.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <h3>Starter</h3>
+            <p class="pricing-desc">For small businesses launching their first digital product.</p>
+            <p class="pricing-amount">$999<span>/project</span></p>
+            <ul class="pricing-features">
+              <li>Single website or landing page</li>
+              <li>Responsive design</li>
+              <li>Basic SEO setup</li>
+              <li>2 weeks of post-launch support</li>
+              <li>Up to 2 revision rounds</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Get Started</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured reveal">
+            <p class="pricing-badge">Most Popular</p>
+            <h3>Professional</h3>
+            <p class="pricing-desc">For growing companies that need custom software or AI features.</p>
+            <p class="pricing-amount">$4,999<span>/project</span></p>
+            <ul class="pricing-features">
+              <li>Custom web or mobile application</li>
+              <li>AI chatbot or automation module</li>
+              <li>API integrations</li>
+              <li>3 months of support</li>
+              <li>Dedicated project manager</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Get Started</a>
+          </article>
+
+          <article class="pricing-card reveal">
+            <h3>Enterprise</h3>
+            <p class="pricing-desc">For organisations running large-scale digital transformation.</p>
+            <p class="pricing-amount">Custom</p>
+            <ul class="pricing-features">
+              <li>Full-stack custom platform</li>
+              <li>Advanced ML / AI systems</li>
+              <li>Cloud architecture &amp; DevOps</li>
+              <li>24/7 priority support</li>
+              <li>Dedicated engineering pod</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Talk to Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BLOG PREVIEW ===================== -->
+    <section class="section" id="blog">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--dark">From the Blog</p>
+          <h2 class="section-title">Ideas worth <span class="text-gradient">a few minutes</span></h2>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card reveal">
+            <div class="blog-thumb blog-thumb--one" aria-hidden="true"></div>
+            <div class="blog-body">
+              <span class="blog-tag">AI &amp; Business</span>
+              <h3>How AI is Changing Small Businesses</h3>
+              <p>Practical ways small teams are using AI to compete with much larger companies.</p>
+              <a href="#" class="blog-link">Read article &rarr;</a>
+            </div>
+          </article>
+          <article class="blog-card reveal">
+            <div class="blog-thumb blog-thumb--two" aria-hidden="true"></div>
+            <div class="blog-body">
+              <span class="blog-tag">Web Development</span>
+              <h3>Top Web Development Trends in 2026</h3>
+              <p>The frameworks, patterns, and performance habits shaping this year's best sites.</p>
+              <a href="#" class="blog-link">Read article &rarr;</a>
+            </div>
+          </article>
+          <article class="blog-card reveal">
+            <div class="blog-thumb blog-thumb--three" aria-hidden="true"></div>
+            <div class="blog-body">
+              <span class="blog-tag">Automation</span>
+              <h3>Why Every Startup Needs AI Automation</h3>
+              <p>The operational tasks worth automating first, and how to measure the payoff.</p>
+              <a href="#" class="blog-link">Read article &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section section--tint" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--dark">FAQ</p>
+          <h2 class="section-title">Questions we hear <span class="text-gradient">most often</span></h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>How much does a project cost?</summary>
+            <p>Pricing depends on scope and complexity. Starter projects begin around $999, while custom platforms are quoted after a free scoping call.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How long does a typical project take?</summary>
+            <p>Simple websites take 2&ndash;4 weeks. Custom software and AI products typically run 8&ndash;16 weeks depending on scope.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do you handle data security?</summary>
+            <p>We follow secure coding practices, encrypt sensitive data, and can sign NDAs and data processing agreements on request.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you offer ongoing maintenance?</summary>
+            <p>Yes. All plans include a maintenance window, with extended support packages available for long-term partners.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What support do you provide after launch?</summary>
+            <p>We offer monitoring, bug fixes, and feature updates through email, chat, or a dedicated support channel depending on your plan.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Who owns the code and IP after delivery?</summary>
+            <p>You do. Full source code and intellectual property transfer to you upon final payment.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What technologies do you build with?</summary>
+            <p>We choose the right tool for the job &mdash; commonly JavaScript, Python, Node.js, cloud platforms like AWS, and modern AI APIs.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can you build fully custom software, not just templates?</summary>
+            <p>Yes &mdash; the majority of our work is custom-built software designed specifically around each client's workflows.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta-band reveal">
+      <div class="container cta-inner">
+        <h2>Ready to Build Something Amazing?</h2>
+        <p>Let's discuss how AI can transform your business.</p>
+        <a href="#contact" class="btn btn-light">Schedule a Free Consultation</a>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--dark">Contact</p>
+          <h2 class="section-title">Let's talk about <span class="text-gradient">your project</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <ul class="contact-details">
+              <li>
+                <span class="contact-icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong>Address</strong>
+                  <p>4th Floor,virtual, Sector 62, Noida, Uttar Pradesh 201309, India</p>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">📞</span>
+                <div>
+                  <strong>Phone</strong>
+                  <p><a href="tel:+911204567890">+91 120 456 7890</a></p>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <p><a href="mailto:hello@nextgenaisolutions.com">example@nextgenaisolutions.com</a></p>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">🕐</span>
+                <div>
+                  <strong>Business Hours</strong>
+                  <p>Monday&ndash;Friday, 9:00 AM&ndash;6:00 PM IST</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="social-links" aria-label="Social media links">
+              <a href="#" aria-label="LinkedIn">in</a>
+              <a href="#" aria-label="Twitter / X">X</a>
+              <a href="#" aria-label="Instagram">IG</a>
+              <a href="#" aria-label="Facebook">f</a>
+            </div>
+
+            <div class="map-placeholder" role="img" aria-label="Map placeholder showing office location in Sector 62, Noida">
+              <span>Map: Cyber Heights, Sector 62, Noida</span>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+            </div>
+            <div class="form-row">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel">
+            </div>
+            <div class="form-row">
+              <label for="message">Tell us about your project</label>
+              <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name brand-name--footer">NextGen <strong>AI</strong> Solutions</span>
+        <p>Transforming Businesses with Intelligent Technology.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Quick links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Services">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#services">AI Chatbot Development</a></li>
+          <li><a href="#services">Custom Software</a></li>
+          <li><a href="#services">Website Development</a></li>
+          <li><a href="#services">Mobile Apps</a></li>
+          <li><a href="#services">Cloud Solutions</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Company">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h3>Follow Us</h3>
+        <div class="social-links social-links--footer" aria-label="Social media links">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Twitter / X">X</a>
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">f</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 NextGen AI Solutions. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
